@@ -1,3 +1,1 @@
-public class tugas {
-    
-}
+import java.util.Scanner;
