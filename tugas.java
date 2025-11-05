@@ -18,6 +18,8 @@ public class tugas {
 
     System.out.println("masukan nilai rekayasa perangkat lunak");
     double rpl = data.nextDouble();
-    
+
+    double rataRata = (strukturData + PemrogramanBerorientasiObjek + basisData + algoritmaPemro + rpl) / 5;
+    double ipk = (rataRata/100)*4;
  }   
-}
+} 
