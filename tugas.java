@@ -15,5 +15,9 @@ public class tugas {
 
     System.out.println("masukkan nilai algortimat dan pemrogramman");
     double algoritmaPemro = data.nextDouble();
+
+    System.out.println("masukan nilai rekayasa perangkat lunak");
+    double rpl = data.nextDouble();
+    
  }   
 }
