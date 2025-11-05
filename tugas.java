@@ -21,5 +21,18 @@ public class tugas {
 
     double rataRata = (strukturData + PemrogramanBerorientasiObjek + basisData + algoritmaPemro + rpl) / 5;
     double ipk = (rataRata/100)*4;
+
+    String Predikat;
+    if (ipk >= 3.75) {
+        Predikat = "A (Sangat Baik)";
+    } else if (ipk >= 3.50) {
+        Predikat = "AB (Baik Sekali)";
+    } else if (ipk >= 3.00) {
+        Predikat = "B (Baik)";
+    } else if (ipk >= 2.50) {
+        Predikat = "BC (cukup)";
+    } else {
+        Predikat = "C (kurang)";
+    }
  }   
 } 
