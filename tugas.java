@@ -12,7 +12,8 @@ public class tugas {
 
     System.out.println("masukan nilai basis data");
     double basisData = data.nextDouble();
-    
 
+    System.out.println("masukkan nilai algortimat dan pemrogramman");
+    double algoritmaPemro = data.nextDouble();
  }   
 }
