@@ -6,5 +6,9 @@ public class tugas {
 
     System.out.println("masukan nilai struktur data");
     double strukturData = data.nextDouble();
+
+    System.out.println("masukan nilai pemrograman berorientasi objek");
+    double PemrogramanBerorientasiObjek = data.nextDouble();
+    
  }   
 }
