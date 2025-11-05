@@ -40,6 +40,40 @@ public class tugas {
     System.out.printf("IPK (sederhana): %.2f\n", ipk);
     System.out.println("Predikat: " + Predikat);
 
-    
+    if (Predikat.startsWith("A")) { // A atau AB
+            System.out.println("\nAnda memenuhi syarat untuk mendaftar sebagai Asisten Dosen.");
+            System.out.println("Pilih mata kuliah yang ingin diajukan:");
+            System.out.println("1. Struktur Data");
+            System.out.println("2. Pemrograman Berorientasi Objek");
+            System.out.println("3. Basis Data");
+            System.out.println("4. Algoritma dan Pemrograman");
+            System.out.println("5. Rekayasa Perangkat Lunak");
+
+            System.out.print("Masukkan pilihan (1-5): ");
+            int pilihan = data.nextInt();
+            double nilaiPilihan = 0;
+
+            switch (pilihan) {
+                case 1:
+                    nilaiPilihan = strukturData;
+                    break;
+                case 2:
+                    nilaiPilihan = PemrogramanBerorientasiObjek;
+                    break;
+                case 3:
+                    nilaiPilihan = basisData;
+                    break;
+                case 4:
+                    nilaiPilihan = algoritmaPemro;
+                    break;
+                case 5:
+                    nilaiPilihan = rpl;
+                    break;
+                default:
+                    System.out.println("Pilihan tidak valid.");
+                    data.close();
+                    return;
+            }
  }   
+}
 } 
