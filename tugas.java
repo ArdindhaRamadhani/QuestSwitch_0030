@@ -34,5 +34,12 @@ public class tugas {
     } else {
         Predikat = "C (kurang)";
     }
+
+    System.out.println("\n=== Hasil Penilaian ===");
+    System.out.printf("Rata rata nilai: %.2f\n", rataRata);
+    System.out.printf("IPK (sederhana): %.2f\n", ipk);
+    System.out.println("Predikat: " + Predikat);
+
+    
  }   
 } 
